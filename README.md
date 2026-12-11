@@ -1,3 +1,7 @@
+> ## 📊 [View the interactive dashboard](https://raw.githack.com/Michaelwwk/appStoreAnalytics/main/dashboard/index.html)
+>
+> Opens the rendered dashboard directly in your browser — objective, pipeline, models, charts and outcomes. (Source: [`dashboard/index.html`](dashboard/index.html))
+
 <img src="https://github.com/Michaelwwk/appStoreAnalytics/blob/main/images/allLogosCombined.png" width="470" height="170">
 
 # Background
